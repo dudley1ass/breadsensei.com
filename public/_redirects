@@ -1,2 +1,3 @@
+# Netlify-only. Render uses Dashboard redirects OR routes in ../render.yaml (this file is ignored on Render).
 /favicon.ico    /favicon.svg    200
 /*    /index.html   200
